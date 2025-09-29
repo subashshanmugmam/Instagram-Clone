@@ -1,0 +1,135 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "https://picsum.photos/id/1011/600/400"
+      },
+      "image": "https://picsum.photos/id/1018/600/600",
+      "caption": "Beautiful sunset today! 🌅",
+      "likes": 142,
+      "timestamp": "2024-09-25T14:30:00.000Z",
+      "comments": [
+        {
+          "user": "travel_girl",
+          "comment": "Amazing shot! 📸"
+        },
+        {
+          "user": "nature_lover",
+          "comment": "Where was this taken?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "travel_girl",
+        "profile_pic": "https://picsum.photos/id/292/600/400"
+      },
+      "image": "https://picsum.photos/id/1022/600/600",
+      "caption": "Exploring new places ✈️ #wanderlust",
+      "likes": 89,
+      "timestamp": "2024-09-24T10:15:00.000Z",
+      "comments": [
+        {
+          "user": "adventure_seeker",
+          "comment": "So jealous! 😍"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "chef_mario",
+        "profile_pic": "https://picsum.photos/id/1025/600/400"
+      },
+      "image": "https://picsum.photos/id/1080/600/600",
+      "caption": "Homemade pasta night! 🍝 Recipe coming soon",
+      "likes": 234,
+      "timestamp": "2024-09-23T19:45:00.000Z",
+      "comments": [
+        {
+          "user": "foodie_frank",
+          "comment": "This looks incredible!"
+        },
+        {
+          "user": "pasta_lover",
+          "comment": "Can't wait for the recipe!"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": 1,
+      "user": {
+        "username": "john_doe",
+        "profile_pic": "https://picsum.photos/id/1011/600/400"
+      },
+      "image": "https://picsum.photos/id/1015/600/800"
+    },
+    {
+      "id": 2,
+      "user": {
+        "username": "travel_girl",
+        "profile_pic": "https://picsum.photos/id/292/600/400"  
+      },
+      "image": "https://picsum.photos/id/1020/600/800"
+    },
+    {
+      "id": 3,
+      "user": {
+        "username": "chef_mario",
+        "profile_pic": "https://picsum.photos/id/1025/600/400"
+      },
+      "image": "https://picsum.photos/id/1030/600/800"
+    },
+    {
+      "id": 4,
+      "user": {
+        "username": "art_by_ava",
+        "profile_pic": "https://picsum.photos/id/1074/600/400"
+      },
+      "image": "https://picsum.photos/id/1035/600/800"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "john_doe",
+    "profile_pic": "https://picsum.photos/id/1011/600/400",
+    "followers": 542,
+    "following": 256,
+    "posts_count": 12
+  },
+  "suggestions": [
+    {
+      "id": 1,
+      "username": "travel_girl",
+      "profile_pic": "https://picsum.photos/id/292/600/400"
+    },
+    {
+      "id": 2,
+      "username": "chef_mario", 
+      "profile_pic": "https://picsum.photos/id/1025/600/400"
+    },
+    {
+      "id": 3,
+      "username": "art_by_ava",
+      "profile_pic": "https://picsum.photos/id/1074/600/400"
+    },
+    {
+      "id": 4,
+      "username": "music_mike",
+      "profile_pic": "https://picsum.photos/id/1040/600/400"
+    },
+    {
+      "id": 5,
+      "username": "fitness_fiona",
+      "profile_pic": "https://picsum.photos/id/1045/600/400"
+    }
+  ]
+}
